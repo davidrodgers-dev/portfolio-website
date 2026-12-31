@@ -1,16 +1,439 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout
+  title="Home"
+  description="David Rodgers - Data & Technology Professional specializing in Data Engineering, Data Science, Machine Learning, and Analytics."
+>
+	<main>
+	<section class="hero">
+		<div class="hero-content">
+		<p class="eyebrow">Data & Technology Professional</p>
+
+		<h1>David Rodgers</h1>
+
+		<p class="specialties">
+			Data Engineering <span>•</span>
+			Data Science <span>•</span>
+			Machine Learning <span>•</span>
+			Analytics
+		</p>
+
+		<p class="hero-description">
+			Data and technology professional with expertise spanning
+			data engineering, data science, machine learning, and analytics.
+			Holds a master's degree in Data Analytics, with four years
+			of professional analytics experience and a broader 20-year
+			career in information technology.
+		</p>
+
+		<div class="hero-actions">
+			<a href="/projects" class="button-primary">
+			View Projects
+			</a>
+
+			<a href="/about" class="button-secondary">
+			About Me
+			</a>
+		</div>
+		</div>
+	</section>
+	<section class="featured-project">
+		<div class="section-heading">
+			<p class="eyebrow">Featured Project</p>
+			<h2>Congressional Legislation Intelligence Platform</h2>
+		</div>
+
+		<div class="project-card">
+			<div class="project-content">
+			<p class="project-status">In Development</p>
+
+			<h3>CLIP</h3>
+
+			<p>
+				An engineering project focused on building a platform
+				for collecting, processing, and analyzing congressional
+				legislation data.
+			</p>
+
+			<p>
+				Designed to demonstrate practical experience in
+				data engineering, cloud infrastructure, and
+				production-oriented application development.
+			</p>
+
+			<div class="project-tags">
+				<span>Python</span>
+				<span>AWS</span>
+				<span>Data Engineering</span>
+				<span>Cloud Infrastructure</span>
+			</div>
+
+			<a href="/projects/clip" class="project-link">
+				Explore CLIP →
+			</a>
+			</div>
+		</div>
+		</section>
+
+		<section class="expertise">
+			<div class="section-heading">
+				<p class="eyebrow">Technical Expertise</p>
+				<h2>Skills & Technologies</h2>
+				<p>
+				Experience spanning data engineering, analytics,
+				machine learning, and cloud infrastructure.
+				</p>
+			</div>
+
+			<div class="expertise-grid">
+
+				<article class="expertise-card">
+				<h3>Data Engineering</h3>
+
+				<p>
+					Professional experience working with data pipelines,
+					data processing workflows, Python, and SQL.
+				</p>
+
+				<div class="skill-tags">
+					<span>Python</span>
+					<span>SQL</span>
+					<span>Data Pipelines</span>
+				</div>
+				</article>
+
+				<article class="expertise-card">
+				<h3>Data Science & Machine Learning</h3>
+
+				<p>
+					Graduate-level machine learning education,
+					complemented by professional experience in
+					Python and statistical analysis.
+				</p>
+
+				<div class="skill-tags">
+					<span>Machine Learning</span>
+					<span>Python</span>
+					<span>Statistics</span>
+				</div>
+				</article>
+
+				<article class="expertise-card">
+				<h3>Data Analytics & BI</h3>
+
+				<p>
+					Four years of professional experience using
+					analytical tools and statistical methods
+					to support data-driven decision-making.
+				</p>
+
+				<div class="skill-tags">
+					<span>Power BI</span>
+					<span>SQL</span>
+					<span>Python</span>
+					<span>Statistics</span>
+				</div>
+				</article>
+
+				<article class="expertise-card">
+				<h3>Cloud & Infrastructure</h3>
+
+				<p>
+					Extensive professional experience in systems
+					administration and cloud migrations,
+					complemented by ongoing AWS project development.
+				</p>
+
+				<div class="skill-tags">
+					<span>AWS</span>
+					<span>Systems Administration</span>
+					<span>Cloud Migrations</span>
+				</div>
+				</article>
+
+			</div>
+		</section>
+
+		<section class="background">
+			<div class="section-heading">
+				<p class="eyebrow">Professional Background</p>
+				<h2>Experience & Education</h2>
+			</div>
+
+			<div class="background-grid">
+
+				<article class="background-card">
+				<span class="background-number">20</span>
+				<h3>Years in Information Technology</h3>
+				<p>
+					Extensive experience in systems administration,
+					enterprise infrastructure, and cloud migrations,
+					providing a strong technical foundation for
+					modern data engineering.
+				</p>
+				</article>
+
+				<article class="background-card">
+				<span class="background-number">4</span>
+				<h3>Years in Data Analytics</h3>
+				<p>
+					Professional experience working with Python,
+					SQL, Power BI, statistics, and data pipelines
+					to support analytical and data-driven solutions.
+				</p>
+				</article>
+
+				<article class="background-card">
+				<span class="background-number">MS</span>
+				<h3>Master's in Data Analytics</h3>
+				<p>
+					Graduate education in data analytics,
+					including machine learning and
+					statistical methods.
+				</p>
+				</article>
+
+			</div>
+			</section>
+
+
+
+
+	</main>
+</BaseLayout>
+
+<style>
+  .hero {
+    padding: 5rem 0;
+  }
+
+  .hero-content {
+    max-width: 800px;
+  }
+
+  .eyebrow {
+    color: var(--color-accent);
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  h1 {
+    margin: 0.5rem 0 1rem;
+  }
+
+  .specialties {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--color-text);
+  }
+
+  .specialties span {
+    color: var(--color-accent);
+    margin: 0 0.35rem;
+  }
+
+  .hero-description {
+    max-width: 700px;
+    margin-top: 2rem;
+    font-size: 1.15rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .hero-actions a {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+  }
+
+  .button-primary {
+    background-color: var(--color-accent);
+    color: white;
+  }
+
+  .button-primary:hover {
+    background-color: #1d4ed8;
+    text-decoration: none;
+  }
+
+  .button-secondary {
+    border: 1px solid var(--color-border);
+    color: var(--color-text);
+    background-color: var(--color-surface);
+  }
+
+  .button-secondary:hover {
+    background-color: var(--color-border);
+    text-decoration: none;
+  }
+
+  @media (max-width: 768px) {
+    .hero {
+      padding: 3rem 0;
+    }
+  }
+
+  .featured-project {
+  padding: 3rem 0 5rem;
+}
+
+.section-heading {
+  margin-bottom: 2rem;
+}
+
+.project-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 2.5rem;
+}
+
+.project-content {
+  max-width: 750px;
+}
+
+.project-status {
+  display: inline-block;
+  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.project-card h3 {
+  font-size: 2rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.project-tags span {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.35rem 0.85rem;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+/* Technical Expertise */
+
+.expertise {
+  padding: 3rem 0 5rem;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.expertise-card {
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.expertise-card h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.expertise-card p {
+  flex-grow: 1;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.skill-tags span {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-card {
+    padding: 1.5rem;
+  }
+}
+/* Professional Background */
+
+.background {
+  padding: 3rem 0 5rem;
+}
+
+.background-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.background-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.background-number {
+  display: block;
+  color: var(--color-accent);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.background-card h3 {
+  font-size: 1.25rem;
+  margin: 0 0 1rem;
+}
+
+.background-card p {
+  margin-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .background-grid {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
