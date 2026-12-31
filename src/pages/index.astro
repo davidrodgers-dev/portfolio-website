@@ -76,6 +76,86 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 			</div>
 		</div>
 		</section>
+
+		<section class="expertise">
+			<div class="section-heading">
+				<p class="eyebrow">Technical Expertise</p>
+				<h2>Skills & Technologies</h2>
+				<p>
+				Experience spanning data engineering, analytics,
+				machine learning, and cloud infrastructure.
+				</p>
+			</div>
+
+			<div class="expertise-grid">
+
+				<article class="expertise-card">
+				<h3>Data Engineering</h3>
+
+				<p>
+					Professional experience working with data pipelines,
+					data processing workflows, Python, and SQL.
+				</p>
+
+				<div class="skill-tags">
+					<span>Python</span>
+					<span>SQL</span>
+					<span>Data Pipelines</span>
+				</div>
+				</article>
+
+				<article class="expertise-card">
+				<h3>Data Science & Machine Learning</h3>
+
+				<p>
+					Graduate-level machine learning education,
+					complemented by professional experience in
+					Python and statistical analysis.
+				</p>
+
+				<div class="skill-tags">
+					<span>Machine Learning</span>
+					<span>Python</span>
+					<span>Statistics</span>
+				</div>
+				</article>
+
+				<article class="expertise-card">
+				<h3>Data Analytics & BI</h3>
+
+				<p>
+					Four years of professional experience using
+					analytical tools and statistical methods
+					to support data-driven decision-making.
+				</p>
+
+				<div class="skill-tags">
+					<span>Power BI</span>
+					<span>SQL</span>
+					<span>Python</span>
+					<span>Statistics</span>
+				</div>
+				</article>
+
+				<article class="expertise-card">
+				<h3>Cloud & Infrastructure</h3>
+
+				<p>
+					Extensive professional experience in systems
+					administration and cloud migrations,
+					complemented by ongoing AWS project development.
+				</p>
+
+				<div class="skill-tags">
+					<span>AWS</span>
+					<span>Systems Administration</span>
+					<span>Cloud Migrations</span>
+				</div>
+				</article>
+
+			</div>
+		</section>
+
 	</main>
 </BaseLayout>
 
@@ -211,5 +291,62 @@ import BaseLayout from "../layouts/BaseLayout.astro";
   display: inline-block;
   margin-top: 1rem;
   font-weight: 600;
+}
+
+/* Technical Expertise */
+
+.expertise {
+  padding: 3rem 0 5rem;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.expertise-card {
+  display: flex;
+  flex-direction: column;
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.expertise-card h3 {
+  margin-top: 0;
+  font-size: 1.4rem;
+}
+
+.expertise-card p {
+  flex-grow: 1;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.5rem;
+}
+
+.skill-tags span {
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.35rem 0.8rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .expertise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-card {
+    padding: 1.5rem;
+  }
 }
 </style>
